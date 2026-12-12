@@ -1,0 +1,5 @@
+PORTFOLIO UPDATE — cjwhatmore.github.io
+
+Extract this archive, then copy its contents into the root of your existing repository. Merge Projects/ and assets/ into the existing folders, rather than replacing those folders. Replace index.html, add project-visuals.css. Keep style.css, donut.js, existing project files and existing assets. Commit and push to master.
+
+The update uses the existing assets/fallsensor.jpeg; current fall sensor photos can be added later. The original fusion-reactor link was already missing its target and is left unchanged. The CAD viewer is an image-based turntable, not a downloadable 3D model; original CAD files and saved Onshape HTML are deliberately omitted. The web plots are generated from the original solver. Browser interaction is not live-tested.
