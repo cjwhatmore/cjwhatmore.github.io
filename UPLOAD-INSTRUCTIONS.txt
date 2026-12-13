@@ -1,5 +1,12 @@
-PORTFOLIO UPDATE — cjwhatmore.github.io
+COOPER WHATMORE PORTFOLIO — CONSOLIDATED WEBSITE UPDATE
 
-Extract this archive, then copy its contents into the root of your existing repository. Merge Projects/ and assets/ into the existing folders, rather than replacing those folders. Replace index.html, add project-visuals.css. Keep style.css, donut.js, existing project files and existing assets. Commit and push to master.
+1. Extract this ZIP on your computer.
+2. Open https://github.com/cjwhatmore/cjwhatmore.github.io and choose the master branch.
+3. From the repository ROOT (not inside Projects or assets), select Add file > Upload files.
+4. Drag the CONTENTS of the extracted folder into the upload area, including Projects and assets. Do not drag the outer folder or ZIP itself. Commit to master.
+5. Keep all original repository files not included here. In particular, do not delete style.css, donut.js, script.js, Projects/cam-analysis.html, Projects/cam-simulator.html, Projects/donut.html, your resume, original images, or .github/workflows/deploy.yml.
+6. After GitHub Pages deploys, hard-refresh the site (Ctrl+F5).
 
-The update uses the existing assets/fallsensor.jpeg; current fall sensor photos can be added later. The original fusion-reactor link was already missing its target and is left unchanged. The CAD viewer is an image-based turntable, not a downloadable 3D model; original CAD files and saved Onshape HTML are deliberately omitted. The web plots are generated from the original solver. Browser interaction is not live-tested.
+Includes: latest fall sensor page, its stylesheet and five local images; both Edge Prodigy design viewers; Cahn–Hilliard figures and solver; homepage; rounded favicon; redirect for the mistakenly uploaded root fall-sensor.html.
+
+This is an all-in-one OVERLAY for your existing GitHub repository, not a standalone repository backup. The original cam/fusion/resume assets and deployment files are already in your repository and intentionally left alone. The pre-existing fusion-reactor.html link has no corresponding page in the repository. No CAD source files are included.
